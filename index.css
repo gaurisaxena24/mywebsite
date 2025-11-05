@@ -1,0 +1,35 @@
+body{
+    background: #37123a
+}
+#main-div{
+     background: #172a70;
+     width:70%;
+     height:600px; 
+     margin-left: 15%;
+
+
+}
+#name{
+    color:  #999bd7;
+    text-align: center; 
+    /* border: solid  #242434 0.5px ; */
+    /* margin-top: 10px; */
+    padding-top: 20px;
+    font: 'san-serif';
+    font-size: 35px;
+    font-weight: 600px;
+
+}
+hr{
+width: 90%;
+margin-left:5%;
+}
+
+p {
+    color:  #d7d7e5;
+  text-align: center;
+}
+img{
+    width:100px; 
+    
+}
